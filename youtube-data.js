@@ -10,6 +10,12 @@ const youtubeChannel = "https://www.youtube.com/@n_kento_official/videos";
 
 const youtubeData = [
   {
+    "date": "2026/12/03",
+    "title": "#なにわ男子 #西畑大吾 さんと #超HENSHIN ❤️‍🔥#中島健人",
+    "comment": "",
+    "url": "https://www.youtube.com/watch?v=dM7NKAvTuF8"
+  },
+  {
     "date": "2026/11/25",
     "title": "ヒーローケンティー(アイドライダー星)のお仕事setlog☆ #中島健人 #超HENSHIN",
     "comment": "",
