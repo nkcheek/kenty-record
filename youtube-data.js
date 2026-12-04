@@ -10,6 +10,12 @@ const youtubeChannel = "https://www.youtube.com/@n_kento_official/videos";
 
 const youtubeData = [
   {
+    "date": "2026/12/04",
+    "title": "中島健人「クリスマスChu」-Song Clip-",
+    "comment": "4thシングル『超☆HENSHIN』カップリング曲「クリスマスChu」の先行配信を記念してSong Clipを公開しました！\n\n中島健人自身が作詞作曲を務めた\nきらめく冬の街をまっすぐな恋心で甘く彩る、とびきりのロマンティックラブソングです！\n\nぜひ何度もお楽しみください！\n\n■「クリスマスChu」配信\nhttps://KentoNakajima.lnk.to/ChristmasChu\n\n■「超☆HENSHIN」配信\nhttps://KentoNakajima.lnk.to/CHOUHENSHIN\n\n■「超☆HENSHIN」Music Video\nhttps://youtu.be/7qiOPfB_kCM\n\n【商品概要】\n■初回限定盤A［BD／DVD］\n価格：￥2,750(tax in)\n品番：SECN52-53/54-55\n\nTrack List –\n1. 超☆HENSHIN\n（作詞：Nana Moroboshi (SUPA LOVE) / Kento Nakajima 作曲：Nana Moroboshi (SUPA LOVE) 編曲：Nana Moroboshi (SUPA LOVE) / Takuma Sogi (SUPA LOVE) / Takuya Watanabe\n2. クリスマスChu\n（作詞・作曲：Kento Nakajima 編曲：Nobuhiro Tahara）\n3. 逆恍\n（作詞 ・作曲：Sean Oshima 編曲：Takuya Watanabe）\n \nBD／DVD -\n・「超☆HENSHIN」MUSIC VIDEO\n・「超☆HENSHIN」MUSIC VIDEO MAKING SCENE\n※BDとDVDの内容は同一となります。\n \n封入特典物 –\n・Photo Book 32P\n・三方背ケース付\n・Nカード1種\n・特典応募用シリアルナンバー\n \n■初…",
+    "url": "https://www.youtube.com/watch?v=mDJNIP6h6jw"
+  },
+  {
     "date": "2026/12/03",
     "title": "#なにわ男子 #西畑大吾 さんと #超HENSHIN ❤️‍🔥#中島健人",
     "comment": "",
