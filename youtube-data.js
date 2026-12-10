@@ -10,6 +10,18 @@ const youtubeChannel = "https://www.youtube.com/@n_kento_official/videos";
 
 const youtubeData = [
   {
+    "date": "2026/12/10",
+    "title": "#中島健人 最新曲「超⭐HENSHIN」MV公開中⭐ぜひご覧ください˚₊·—̳͟͞͞❤️‍🔥⟢🪐 #超HENSHIN",
+    "comment": "",
+    "url": "https://www.youtube.com/watch?v=UTqH1T9DqKc"
+  },
+  {
+    "date": "2026/12/10",
+    "title": "#中島健人 最新曲「超⭐HENSHIN」MV公開中⭐ぜひご覧ください˚₊·—̳͟͞͞❤️‍🔥⟢🪐 #超HENSHIN",
+    "comment": "",
+    "url": "https://www.youtube.com/watch?v=j7S-LM3ZCrI"
+  },
+  {
     "date": "2026/12/09",
     "title": "#クリスマスChu 先行配信スタート❄️♡｡༝ぜひこの冬何度でもお聴きください🤍#中島健人",
     "comment": "",
