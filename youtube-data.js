@@ -10,6 +10,12 @@ const youtubeChannel = "https://www.youtube.com/@n_kento_official/videos";
 
 const youtubeData = [
   {
+    "date": "2026/12/17",
+    "title": "#BOYNEXTDOOR #JEAHYUN さんと#超HENSHIN 🤍🖤  @boynextdoor_official",
+    "comment": "",
+    "url": "https://www.youtube.com/watch?v=e5Oj4o8Xe4M"
+  },
+  {
     "date": "2026/12/15",
     "title": "#中島健人 最新曲「超⭐HENSHIN」MV公開中⭐ぜひご覧ください˚₊·—̳͟͞͞❤️‍🔥⟢🪐 #超HENSHIN",
     "comment": "",
