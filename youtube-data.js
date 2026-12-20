@@ -11,6 +11,18 @@ const youtubeChannel = "https://www.youtube.com/@n_kento_official/videos";
 const youtubeData = [
   {
     "date": "2026/12/20",
+    "title": "中島健人『超☆HENSHIN』ファンコール動画☆",
+    "comment": "12/16(水)発売4thシングル『超☆HENSHIN』ファンコール講座を開催！\n\n■「超☆HENSHIN」配信中\nhttps://KentoNakajima.lnk.to/CHOUHENSHIN\n\n■「超☆HENSHIN」Music Video\nhttps://youtu.be/7qiOPfB_kCM\n\nN's Performers\nKoji\nShiryu\nSolomon\nYastaka\n\n■「クリスマスChu」配信中\nhttps://KentoNakajima.lnk.to/ChristmasChu\n\n■「クリスマスChu」Song Clip\nhttps://youtu.be/mDJNIP6h6jw\n\n【中島健人公式HP】\nhttps://www.nakajimakento.com/\n【中島健人公式Instagram】https://www.instagram.com/kento.nakajima_313\n【中島健人公式X】https://x.com/KENTO_Team_N\n【中島健人 Official YouTube】　https://www.youtube.com/@n_kento_official\n【中島健人公式TikTok】　https://www.tiktok.com/@kento_nakajima313\n\n#中島健人 #超HENSHIN",
+    "url": "https://www.youtube.com/watch?v=3LUzUZqLrvM"
+  },
+  {
+    "date": "2026/12/20",
+    "title": "#中島健人 最新曲「超⭐HENSHIN」MV公開中⭐ぜひご覧ください˚₊·—̳͟͞͞❤️‍🔥⟢🪐 #超HENSHIN",
+    "comment": "",
+    "url": "https://www.youtube.com/watch?v=s8BPjA7kH58"
+  },
+  {
+    "date": "2026/12/20",
     "title": "#KEYTOLIT #岩﨑大昇 さんと #超HENSHIN 💫💫#中島健人 @key_to_lit_official",
     "comment": "",
     "url": "https://www.youtube.com/watch?v=rSA8qZ1XSLQ"
