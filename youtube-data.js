@@ -10,6 +10,12 @@ const youtubeChannel = "https://www.youtube.com/@n_kento_official/videos";
 
 const youtubeData = [
   {
+    "date": "2026/12/20",
+    "title": "#KEYTOLIT #岩﨑大昇 さんと #超HENSHIN 💫💫#中島健人 @key_to_lit_official",
+    "comment": "",
+    "url": "https://www.youtube.com/watch?v=rSA8qZ1XSLQ"
+  },
+  {
     "date": "2026/12/18",
     "title": "#中島健人 最新曲「超⭐HENSHIN」MV公開中⭐ぜひご覧ください˚₊·—̳͟͞͞❤️‍🔥⟢🪐 #超HENSHIN",
     "comment": "",
