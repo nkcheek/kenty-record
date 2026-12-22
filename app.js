@@ -234,6 +234,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function openModal(item) {
     currentItem = item;
     const post = item.links && item.links[0] ? item.links[0].url : '';
+    const postLabel = item.links && item.links[0] && item.links[0].title && item.links[0].title.includes('公式で聴く') ? item.links[0].title + ' ↗' : 'X ↗';
 
     modalBody.innerHTML = `
       <div class="modal-top">
@@ -249,7 +250,7 @@ document.addEventListener('DOMContentLoaded', () => {
           <div class="x-body"></div>
           <div class="x-actions">
             <button class="x-more" aria-label="全文を読む・閉じる" hidden>…</button>
-            ${post ? `<a class="x-link" href="${post}" target="_blank" rel="noopener noreferrer">X ↗</a>` : ''}
+            ${post ? `<a class="x-link" href="${post}" target="_blank" rel="noopener noreferrer">${postLabel}</a>` : ''}
           </div>
         </div>
       </div>
