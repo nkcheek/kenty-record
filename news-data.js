@@ -8,6 +8,7 @@
 //   ・トップページには新しい3件が出て、すべての記録は news.html で見られます
 // ============================================================
 const newsData = [
+  { "date": "2026/12/23", "category": "Media", "title": "ブルガリ ホテル 東京「トンボラ」特別映像 本編公開（Instagram）", "url": "https://www.sankei.com/pressrelease/prtimes/JIBJO7HFXRPUBH3F6QZX2QHYDE/" },
   { "date": "2026/12/23", "category": "Release", "title": "2027年新プロジェクト「KENTY LIPS by KENTY FRAGRANCE」始動発表（詳細は2027年夏頃まで）", "url": "https://www.sanspo.com/article/20261223-X4RZP2OHBVPSDJTSZQKHEYVUPU/" },
   { "date": "2026/12/21", "category": "Media", "title": "メディア情報更新（MYOJO 2月号）", "url": "https://www.nakajimakento.com/news/" },
   { "date": "2026/12/17", "category": "Media", "title": "メディア情報更新（CUT 1月号）", "url": "https://www.sonymusic.co.jp/artist/KentoNakajima/info/589454" },
